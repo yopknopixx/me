@@ -1,0 +1,65 @@
+{
+  "SeeDocsAt": "https://github.com/Microsoft/AirSim/blob/main/docs/settings.md",
+  "SettingsVersion": 1.2,
+  "SimMode": "Multirotor",
+  "ClockSpeed": 1.0,
+
+  "Vehicles": {
+    "Drone1": {
+      "VehicleType": "SimpleFlight",
+      "X": 0, "Y": 0, "Z": -2,
+      "Yaw": 0,
+      "Cameras": {
+        "0": {
+          "CaptureSettings": [
+            {
+              "ImageType": 0,
+              "Width": 256,
+              "Height": 144,
+              "FOV_Degrees": 90,
+              "AutoExposureSpeed": 100,
+              "MotionBlurAmount": 0
+            }
+          ],
+          "X": 0.25, "Y": 0, "Z": 0,
+          "Pitch": 0, "Roll": 0, "Yaw": 0
+        },
+        "1": {
+          "CaptureSettings": [
+            {
+              "ImageType": 2,
+              "Width": 256,
+              "Height": 144,
+              "FOV_Degrees": 90
+            }
+          ],
+          "X": 0.25, "Y": 0, "Z": 0,
+          "Pitch": 0, "Roll": 0, "Yaw": 0
+        }
+      }
+    }
+  },
+
+  "CameraDefaults": {
+    "CaptureSettings": [
+      {
+        "ImageType": 0,
+        "Width": 256,
+        "Height": 144,
+        "FOV_Degrees": 90,
+        "AutoExposureSpeed": 100,
+        "MotionBlurAmount": 0
+      }
+    ]
+  },
+
+  "Recording": {
+    "RecordOnMove": false,
+    "RecordInterval": 0.05
+  },
+
+  "SubWindows": [
+    {"WindowID": 0, "CameraName": "0", "ImageType": 0, "VehicleName": "Drone1", "Visible": true},
+    {"WindowID": 1, "CameraName": "1", "ImageType": 2, "VehicleName": "Drone1", "Visible": false}
+  ]
+}

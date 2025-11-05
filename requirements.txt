@@ -1,0 +1,18 @@
+# AirSim and Drone Control
+airsim>=1.8.1
+msgpack-rpc-python>=0.4.1
+
+# Deep Learning and RL
+torch>=2.0.0
+stable-baselines3>=2.0.0
+gymnasium>=0.29.0
+
+# Utilities
+numpy>=1.24.0
+opencv-python>=4.8.0
+matplotlib>=3.7.0
+pillow>=10.0.0
+tqdm>=4.65.0
+
+# Logging and Monitoring
+tensorboard>=2.13.0
